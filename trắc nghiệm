@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
@@ -462,7 +463,8 @@
     const tfData = [
       {
         type: 'tf', id: 'tf1', label: 'Phần II – Câu 1 (Đúng – Sai)',
-        source: `"Những giá trị về lịch sử và văn hóa của mỗi dân tộc... phát triển bền vững, hiệu quả của ngành du lịch nói chung và du lịch văn hóa nói riêng." (SGK Lịch sử 10, tr. 19–20)`,
+        source: `"Những giá trị về lịch sử và văn hóa của mỗi dân tộc, của toàn nhân loại là nguồn tài nguyên quý báu của du lịch, đặc biệt là du lịch văn hóa... Trong mối quan hệ tương tác hai chiều, du lịch phát triển góp phần thúc đẩy bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia. Nhu cầu tham quan, tìm hiểu, trải nghiệm của du khách thôi thúc các cấp chính quyền và nhân dân quan tâm hơn đến việc gìn giữ, bảo tồn, phục dựng và phát huy những giá trị của di tích, di sản. Đó là sự chăm lo bảo tồn và phát huy nguồn lực cốt lõi cho sự phát triển bền vững, hiệu quả của ngành du lịch nói chung và du lịch văn hóa nói riêng."`,
+        citation: '(Sách giáo khoa Lịch sử 10, NXB Giáo dục Việt Nam, tr. 19–20)',
         items: [
           { key: 'a', text: 'Tài nguyên du lịch văn hóa chỉ bao gồm các di sản vật thể và phi vật thể có nguồn gốc từ quá khứ xa xưa, không bao gồm các công trình lao động sáng tạo của con người.', answer: false },
           { key: 'b', text: 'Việc bảo tồn và phát huy giá trị di sản văn hóa không chỉ mang ý nghĩa gìn giữ bản sắc dân tộc mà còn là điều kiện tiên quyết để đảm bảo sự phát triển bền vững của ngành du lịch.', answer: true },
@@ -472,7 +474,8 @@
       },
       {
         type: 'tf', id: 'tf2', label: 'Phần II – Câu 2 (Đúng – Sai)',
-        source: `Tư liệu 1: Luật Du lịch năm 2010.<br/>Tư liệu 2: Phơxt Glô – bơn Vi – da (tháng 3/2018) về du lịch châu Âu.`,
+        source: `<strong>Tư liệu 1:</strong> Tài nguyên du lịch văn hóa bao gồm di tích lịch sử – văn hóa, di tích lịch sử cách mạng, khảo cổ, kiến trúc; giá trị văn hóa truyền thống, lễ hội, văn nghệ dân gian và các giá trị văn hóa khác, công trình lao động sáng tạo của con người có thể được sử dụng cho mục đích du lịch.<br/><span class="text-xs text-ink-700/80 block mt-1 mb-3">(Theo Luật Du lịch năm 2010)</span><strong>Tư liệu 2:</strong> Du lịch là một lĩnh vực tăng trưởng tiềm năng cho nền kinh tế châu Âu, tạo ra hơn 10% GDP của EU và sử dụng lực lượng lao động khoảng hơn 10 triệu người. Các khía cạnh văn hóa chiếm khoảng 40% trong giá trị du lịch ở châu Âu. Di sản độc đáo bao gồm: bảo tàng, nhà hát, di tích khảo cổ học và các thành phố lịch sử… đã khiến châu lục này trở thành điểm du lịch chính.<br/><span class="text-xs text-ink-700/80 block mt-1">(Theo Phơxt Glô – bơn Vi – da, Di sản độc đáo của châu Âu khiến châu lục này trở thành điểm đến du lịch chính, tháng 3/2018)</span>`,
+        citation: '',
         items: [
           { key: 'a', text: 'Điểm chung của cả hai đoạn tư liệu trên là đều đề cập đến giá trị của lịch sử – văn hóa phục vụ cho sự phát triển của ngành du lịch.', answer: true },
           { key: 'b', text: 'Luật Du lịch Việt Nam năm 2010 quy định tài nguyên du lịch văn hóa bao gồm cả di sản văn hóa vật thể và phi vật thể.', answer: true },
@@ -482,7 +485,8 @@
       },
       {
         type: 'tf', id: 'tf3', label: 'Phần II – Câu 3 (Đúng – Sai)',
-        source: `Uyn Đu-ran, Câu chuyện văn minh (SGK Lịch sử 10, tr. 27) về Ấn Độ.`,
+        source: `"Ấn Độ đã cho chúng ta những món quà như môn ngữ pháp và luận lí, triết học và ngụ ngôn, thuật thôi miên và chơi cờ, trên tất cả là các chữ số và hệ thống thập phân,... Ấn Độ dạy chúng ta sự khoan dung, hoà nhã của tâm trí thành thục, sự tĩnh lặng của tâm hồn thanh thản, sự bình tĩnh của tinh thần hiểu biết và sự yêu thương hoà hợp, thống nhất dành cho mọi vật sống."`,
+        citation: '(Theo Uyn Đu-ran, Câu chuyện văn minh, Phần 1: Di sản phương Đông của chúng ta, dẫn theo SGK Lịch sử 10, tr. 27)',
         items: [
           { key: 'a', text: 'Cả Hin-đu giáo và Phật giáo đều ra đời tại Ấn Độ, nhưng Phật giáo đã dần suy yếu và mất đi ảnh hưởng ở nơi khởi phát, trong khi Hin-đu giáo duy trì được sức sống bền bỉ và chi phối sâu sắc đời sống xã hội Ấn Độ.', answer: true },
           { key: 'b', text: 'Chữ viết cổ của Ấn Độ (như chữ Bra-hmi) được dùng để ghi chép nhiều mặt của đời sống, tư tưởng – tôn giáo và truyền bá sang Đông Nam Á để cải biên thành chữ viết bản địa.', answer: true },
@@ -492,7 +496,8 @@
       },
       {
         type: 'tf', id: 'tf4', label: 'Phần II – Câu 4 (Đúng – Sai)',
-        source: `SGK Lịch sử 10, tr. 35, 37 về thời Phục hưng.`,
+        source: `"Thời Phục hưng (thế kỉ XIV – XVII) được gọi theo tên của phong trào Văn hoá Phục hưng – một trào lưu văn hoá ở Tây Âu trên cơ sở phục hưng những thành tựu và giá trị của nền văn minh Hy Lạp – La Mã thời cổ đại... Thành tựu của Văn hoá Phục hưng có ý nghĩa vô cùng to lớn đối với văn minh Tây Âu và nhân loại. Văn hoá Phục hưng được coi là cuộc đấu tranh công khai đầu tiên trên lĩnh vực văn hoá, tư tưởng của giai cấp tư sản chống lại chế độ phong kiến lỗi thời, mở đường cho văn minh Tây Âu phát triển trong những thế kỉ tiếp theo."`,
+        citation: '(Sách giáo khoa Lịch sử 10, NXB Giáo dục Việt Nam, tr. 35, 37)',
         items: [
           { key: 'a', text: 'Văn hoá Phục hưng thực chất là phong trào sao chép nguyên vẹn toàn bộ các giá trị văn hoá, nghệ thuật của văn minh Hy Lạp – La Mã cổ đại nhằm duy trì chế độ phong kiến Tây Âu.', answer: false },
           { key: 'b', text: 'Sự bùng nổ của các thành tựu thiên văn học thời Phục hưng (với thuyết Nhật tâm của Cô-péc-ních, Bru-nô, Ga-li-lê) không chỉ là bước ngoặt của khoa học tự nhiên mà còn giáng một đòn mạnh mẽ vào thế giới quan duy tâm và sự chi phối của Thần học đương thời.', answer: true },
@@ -502,7 +507,8 @@
       },
       {
         type: 'tf', id: 'tf5', label: 'Phần II – Câu 5 (Đúng – Sai)',
-        source: `Vũ Dương Ninh, Lịch sử văn minh thế giới, 1991, tr. 81 về chữ số Ấn Độ và số 0.`,
+        source: `Vào thế kỉ VIII, người Ả Rập nhờ dịch tác phẩm Sít – han – ta mà học tập được chữ số Ấn Độ. Từ Ả Rập, hệ thống chữ số này được truyền sang châu Âu, do đó những chữ số này thường bị gọi nhầm là chữ số Ả Rập. Tư liệu sớm nhất về những chữ số này là các bia đá của A – sô – ca khắc từ thế kỉ III TCN. Tuy nhiên, con số 0 được thấy sớm nhất trong một tài liệu Ả rập năm 873, sau đó 3 năm mới thấy trong tài liệu Ấn Độ. Mặc dầu vậy, người ta vẫn cho rằng, số 0 cũng do người Ấn Độ sáng tạo.`,
+        citation: '(Theo Vũ Dương Ninh (Chủ biên), Lịch sử văn minh thế giới, NXB Giáo dục, Hà Nội, 1991, tr. 81)',
         items: [
           { key: 'a', text: 'Việc sáng tạo ra hệ thống chữ số tự nhiên là một thành tựu nổi bật của văn minh Ấn Độ trên lĩnh vực Toán học.', answer: true },
           { key: 'b', text: 'Hệ thống chữ số tự nhiên được cư dân Ấn Độ sáng tạo ra vào khoảng thế kỉ VIII.', answer: false },
@@ -760,13 +766,13 @@
         </div>
 
         <!-- Source Box -->
-        <div class="bg-cream-100 border-l-4 border-terracotta-500 rounded-r-2xl p-4 mb-5 text-sm text-ink-800 leading-relaxed italic">
-          ${q.source}
-        </div>
-
-        <p class="text-xs font-bold uppercase tracking-wider text-ink-700 mb-3">Chọn Đúng hoặc Sai cho từng nhận định:</p>
-
-        <div class="space-y-3">
+        <blockquote class="bg-cream-100 border-l-4 border-terracotta-500 rounded-r-2xl p-4 sm:p-5 mb-5 text-sm sm:text-[15px] text-ink-800 leading-relaxed shadow-inner">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-terracotta-700 mb-2 flex items-center gap-1.5 not-italic">
+            <i class="fa-solid fa-book-open"></i> Tư liệu lịch sử
+          </div>
+          <div class="italic">${q.source}</div>
+          ${q.citation ? `<footer class="mt-2.5 text-xs text-ink-700/80 font-medium text-right not-italic">${q.citation}</footer>` : ''}
+        </blockquote>
           ${q.items.map(it => {
             const val = userMap[it.key];
             const isCorrectItem = val === it.answer;
